@@ -1,0 +1,8 @@
+path: 'C:\Users\max\OneDrive\Documents\DOCUMENTS\Bristol\Year 4\DST\Sprint 2\DogCOCO'
+train: '.\images\train\'
+val: '.\images\val\'  
+
+nc: 1
+
+names:
+  0: dog
