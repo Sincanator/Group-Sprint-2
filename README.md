@@ -19,3 +19,55 @@ Before we begin building the models, we should consider how we measure how well 
 ## Team divisions:
 - Where da dog at: Mathilde and Max
 - What da dog feelin': Anna, Jonty, Bobby
+
+# Repo Structure
+Report/
+└── Report.pdf
+Supplementary/
+├── supplementary.ipynb
+├── yolo26n.pt
+├── dogCOCO/
+    ├── images/
+        ├── test/
+        └── val/
+    ├── labels/
+        ├── val/
+        └── val.cache
+    ├── data.yaml
+    └── dataset.yaml
+├── runs/
+    ├── detect/
+        └── yolo26n_dog-3/
+            ├── weights/
+            ├── args.yaml
+            ├── results.csv
+            ├── results.png
+            ├── Other Images (not necessary)
+            └── args.yaml (not necessary)
+    └── rfdetr_nano_dog_only/
+        ├── metrics.csv
+        ├── rfdetr_results.png
+        ├── hparams.yaml (not necessary)
+        └── INCLUDE .pth MODEL
+└── alt/      
+    ├── YOLO_results/
+        └── validation_analysis/
+            ├── baseline/
+                ├── box_diagnostics/
+                ├── dog_crops/
+                ├── box_confusion_matrix.png
+                ├── box_iou_results.csv
+                ├── box_metrics_vs_confidence.png
+                ├── confidence_distribution.png
+                ├── confusion_matrix.png
+                ├── image_metrics_vs_confidence.png
+                ├── image_results.csv
+                ├── missed_ground_truth.csv
+                ├── prediction_records.json
+                └── thresold_metrics.csv
+            └── finetuned/
+                └── Same as Baseline Results
+        
+    └── RFDETR_results/
+        └── Same as YOLO_results
+
