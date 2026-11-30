@@ -21,6 +21,8 @@ Before we begin building the models, we should consider how we measure how well 
 - What da dog feelin': Anna, Jonty, Bobby
 
 # Repo Structure
+
+```text
 Report/
 └── Report.pdf
 
@@ -72,3 +74,4 @@ Supplementary/
     │
     └── RFDETR_results/
         └── (Same structure as YOLO_results)
+```
