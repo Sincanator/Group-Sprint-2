@@ -56,6 +56,7 @@ Supplementary/
     │       │   ├── confusion_matrix.png
     │       │   ├── image_metrics_vs_confidence.png
     │       │   ├── image_results.csv
+    |       |   ├── image Thresholding.png 
     │       │   ├── missed_ground_truth.csv
     │       │   ├── prediction_records.json
     │       │   └── threshold_metrics.csv
