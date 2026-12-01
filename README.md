@@ -43,7 +43,7 @@ Supplementary/
 │       ├── rfdetr_results.png
 │       └── model.pth
 │
-└── alt/
+└── alt/ (VALIDATION RESULTS)
     ├── YOLO_results/
     │   └── validation_analysis/
     │       ├── baseline/
