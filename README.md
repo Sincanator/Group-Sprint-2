@@ -20,6 +20,27 @@ Report/
 
 Supplementary/
 ├── supplementary.ipynb
+|
+├── emotion_scripts/
+│   ├── model_tests_cropped_data.ipynb
+│   ├── Final_training_and_testing.ipynb
+│   ├── emotion_model_choice_script.ipynb
+│   └── data_split_creation.py
+|   
+├── emotion_classifier_model/
+│   ├── Loss plots/
+|   ├── Model tests/
+|   |   ├── densenet121_VERY_FINAL_results/
+│   |   ├── Other_tests/
+│   |   └── resnet18_final_results/
+|   |
+│   ├── classification_report.txt
+│   ├── confusion_matrix.png
+│   ├── example_predictions.png
+│   ├── regime.txt
+│   ├── resnet121_final_model.pkl
+│   └── top_losses.png
+|
 ├── yolo26n.pt
 ├── dogCOCO/
 │   ├── images/
